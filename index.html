@@ -870,7 +870,7 @@ function projectBills(base) {
 
   function reset() {
     els.customerClass.value = "Single Family";
-    fillSelect(els.meterSize, POTABLE_METERS, (m) => m, meterLabel, "5/8-inch");
+    fillSelect(els.meterSize, POTABLE_METERS, (m) => m, meterLabel, "3/4-inch");
     els.pumpZone.value = "1";
     els.usage.value = "12";
     els.year.value = "2027";
@@ -879,7 +879,7 @@ function projectBills(base) {
   }
 
   fillSelect(els.customerClass, CUSTOMER_CLASSES, (c) => c, (c) => c, "Single Family");
-  fillSelect(els.meterSize, POTABLE_METERS, (m) => m, meterLabel, "5/8-inch");
+  fillSelect(els.meterSize, POTABLE_METERS, (m) => m, meterLabel, "3/4-inch");
   fillSelect(els.pumpZone, PUMP_ZONES, (z) => z.id, (z) => "Zone " + z.id + " (" + z.elevation + ")", "1");
   fillSelect(els.year, PROPOSED_YEARS, (y) => y, (y) => YEAR_LABEL[y], "2027");
 
